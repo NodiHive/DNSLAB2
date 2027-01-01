@@ -537,6 +537,24 @@
   .pt-s-list li span{ font-family:'IBM Plex Mono', monospace; font-weight:400; font-size:9.5px; letter-spacing:0.12em; text-transform:uppercase; color:var(--gold-soft); margin-top:4px; }
   .pt-s-more{ margin:14px 0 0; font-size:13.5px; color:var(--ink-muted); font-style:italic; }
   @media (max-width:560px){ .pt-s-list li{ flex:1 1 calc(50% - 12px); padding:14px 12px; font-size:16.5px; text-align:center; } .pt-s-list li.pt-s-lead{ flex-basis:100%; max-width:none; margin:0; } }
+
+  /* Phones: the one-line wordmark pushed Register past the right edge. Two lines make room. */
+  @media (max-width:480px){
+    .nav-inner{ padding-left:14px; padding-right:14px; }
+    .nav-row-main{ gap:7px; }
+    .nav-row-main .wordmark-group{ gap:7px; flex:0 0 auto; }
+    .wordmark-mobile{ white-space:normal; overflow:visible; width:162px; font-size:12px; line-height:1.3; }
+    .nav-row-main-right{ gap:7px; flex:0 0 auto; }
+    .nav-cta{ padding-left:9px; padding-right:9px; }
+  }
+  @media (max-width:369px){ .home-link-mobile{ display:none; } }
+  @media (max-width:345px){ .overview-btn{ display:none; } }
+  /* Phone menu: one column, and it scrolls when an opened section makes it tall. */
+  @media (max-width:760px){
+    .nav-links{ flex-wrap:nowrap; }
+    .nav-links.is-open{ max-height:calc(100vh - 80px); max-height:calc(100dvh - 80px); overflow-y:auto; }
+    .nav-links > *{ flex-shrink:0; }
+  }
 </style>
 </head>
 <body>
