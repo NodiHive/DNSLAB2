@@ -155,12 +155,12 @@ window.DNS_SPEAKERS = {
  "bolusani": {
   "name": "Uday Kiran Bolusani",
   "sort": "Bolusani",
-  "title": "Enterprise Architect, SimCorp, former VP Fidelity Investments",
+  "title": "Cognitive Systems Architect · Founder, The Autistic Leader™",
   "img": "spk-uday-kiran-bolusani.jpg",
   "bio": [
-   "Uday Kiran Bolusani works with institutional investment clients on operating-model transformation at SimCorp. In Strategic Product Solutions, he engages senior executives on how front, middle, and back office workflows connect through SimCorp One. He brings 15 years of experience across asset management, insurance, and capital markets, with earlier roles at MassMutual, Fidelity, Aegon, and Morgan Stanley.",
-   "As founder of The Autistic Leader, he draws on his lived experience as an autistic senior leader to examine how organizations communicate, allocate thinking, and make decisions. His work focuses on designing leadership systems for different cognitive styles and on the relationship between human judgment and AI. He shares practical leadership approaches through essays, frameworks, speaking, and a podcast. The Autistic Leader is independent of his SimCorp role.",
-   "He is a former member of the SIFMA Asset Management Group Operations Executive Committee and the InvestOps USA advisory board. He is Dare to Lead trained, a Maxwell Leadership Certified Team Member, and a longtime financial-literacy volunteer through the SIFMA Foundation."
+   "Uday Kiran Bolusani is an autistic senior leader, a Cognitive Systems Architect and the founder of The Autistic Leader™, a weekly newsletter and podcast. Each week he takes one piece of advice every leader already gives, like “read the room,” and turns it into a skill that works for every kind of mind.",
+   "His work starts from one idea: how you lead decides whose thinking gets heard. As AI takes on more of the tasks, judgment becomes the job at every level, and organizations need every kind of mind to do it well. He is the author of five frameworks: the Cognitive Translation Protocol, the Decision Charter, the AI Cognitive Strategy Matrix, the Organizational Judgment Diagnostic and TCEI (Title, Competence, Execution, Influence).",
+   "Uday was diagnosed as autistic at 38, after fifteen years of working out, one meeting at a time, the unwritten rules many leaders pick up by feel. That is why he can explain them step by step. In his career he led a global team across three continents, presented to fund boards and chaired a risk committee of chief investment officers. He gave the keynote The Undesigned Mind at International Allyship Day 2026 and spoke at the 2026 Davos Neurodiversity Summit. He built this platform so that leaders who think differently reach executive and board seats because the organization was designed for that outcome."
   ],
   "sessions": []
  },
